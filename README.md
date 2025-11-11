@@ -119,7 +119,7 @@ Para criar seu próprio mapa:
 3. Adicione obstáculos (mínimo 3) com seus vértices
 4. Execute o programa
 
-**OBS**: Existe um arquivo `MAPAS_EXEMPLO.md` como outros exemplos que testei de diferentes mapas.
+**OBS**: Existe um arquivo `MAPAS_EXEMPLO.md` como outros exemplos que testei diferentes mapas.
 
 ---
 
